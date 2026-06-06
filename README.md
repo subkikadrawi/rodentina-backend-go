@@ -33,7 +33,7 @@ Example `.env` (place in repo root):
 
 ````bash
 # Core DB (Postgres)
-DB_CORE_DSN=postgres://subki@100.102.57.38:5532/bimble_db?sslmode=disable
+DB_CORE_DSN=postgres://sample_user@sample_host/sample-db?sslmode=disable
 # Reporting DB (optional)
 DB_REPORTING_DSN=postgres://report_user:password@127.0.0.1:5432/reporting_db?sslmode=disable
 ````
