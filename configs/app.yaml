@@ -1,0 +1,3 @@
+app_name: rodentina
+server:
+  port: 8080
